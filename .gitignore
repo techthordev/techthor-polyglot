@@ -1,0 +1,53 @@
+# Java / Spring Boot
+target/
+*.class
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Angular
+node_modules/
+dist/
+.angular/
+*.log
+
+# Python / FastAPI (future)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env
+.venv/
+
+# Rust (future)
+target/
+Cargo.lock
+
+# Zed Editor (only!)
+.zed/
+zed.log
+.zhistory
+
+# Other IDEs (just in case)
+.idea/
+*.iml
+*.iws
+out/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+
+# Environment
+.env
+.env.local
