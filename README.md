@@ -16,7 +16,6 @@ My personal polyglot laboratory – one repository for everything I build from 2
 Everything will run behind a single domain with clean API prefixes:  
 `/api/java`, `/api/python`, `/api/rust`
 
-Documentation & architecture → https://sites.google.com/view/techthordev
 
 > I don’t follow trends.  
 > I choose the right tool for each job – and make them work together perfectly.
